@@ -80,7 +80,7 @@ This returns the rules with their source lines. Send the same body without `step
 
 ### Tests of the solver and the second check
 
-372 rosters (360 random ones and the 4 samples, three times) were checked by a separate Python script and compared with an exact method (integer programming with SciPy). No roster broke a rule. 353 of 372 had as many places filled as the exact method; in the other 19 rosters 23 places in total could have been filled as well. In 643 rosters that were damaged on purpose, the second check found the problem every time.
+372 rosters (360 random ones and the 4 samples, three times) were checked by a separate Python script and compared with an exact method (integer programming with SciPy). No roster broke a rule. 353 of 372 had as many places filled as the exact method; in the other 19 rosters 23 places in total could have been filled as well. In 643 finished rosters one person was replaced on purpose. The second check stopped all of them, because a rule was broken or the hour totals no longer matched.
 
 It does **not** check labour law, breaks, overtime or the last shift of the week before.
 
